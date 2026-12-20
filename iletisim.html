@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim &amp; Randevu | Apex Garage &amp; Stance Lab</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header id="ust-baslik">
+        <div class="konteyner ust-menu-duzeni">
+            <a href="index.html" class="marka-logo">APEX <span>GARAGE</span></a>
+            <nav aria-label="Ana Navigasyon">
+                <ul class="nav-listesi">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="hizmetler.html">Hizmetler &amp; Jant Vitrini</a></li>
+                    <li><a href="iletisim.html" class="aktif-link">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="sayfa-baslik-alani">
+            <div class="konteyner">
+                <span class="etiket-rozet">RANDEVU &amp; PROJE BAŞVURUSU</span>
+                <h1>Garaj İletişim ve Kurgu Danışmanlığı</h1>
+                <p>Aracınızın marka/model bilgilerini ve tercih ettiğiniz jant veya süspansiyon paketini paylaşın, size özel fitment reçetesini hazırlayalım.</p>
+            </div>
+        </section>
+
+        <section class="bolum-bosluk">
+            <div class="konteyner iletisim-grid">
+                <article class="bilgi-karti">
+                    <h2>Atölye Bilgileri</h2>
+                    <p><strong>Adres:</strong> Atatürk Oto Sanayi Sitesi, 2. Kısım No: 42, Maslak / İstanbul</p>
+                    <br>
+                    <p><strong>Telefon:</strong> +90 (212) 555 01 42</p>
+                    <p><strong>E-Posta:</strong> info@apexgaragestance.com</p>
+                    <hr class="ayirici-cizgi">
+                    <h3>Çalışma Saatleri</h3>
+                    <ol class="adim-listesi">
+                        <li><strong>Pazartesi - Cuma:</strong> 09:00 &ndash; 19:00</li>
+                        <li><strong>Cumartesi:</strong> 10:00 &ndash; 17:00</li>
+                        <li><strong>Pazar:</strong> Kapalı (Özel Etkinlik &amp; Çekim Günü)</li>
+                    </ol>
+                    <br>
+                    <p><em>Not:</em> Dip basık araçlar için atölye girişimizde <strong>sıfır eğimli rampa</strong> ve gömme makaslı lift mevcuttur.</p>
+                </article>
+
+                <div class="form-kapsayici">
+                    <h2>Proje ve Randevu Başvuru Formu</h2>
+                    <form id="proje-formu" action="#" method="post">
+                        <div class="form-grup">
+                            <label for="ad-soyad">Adınız ve Soyadınız:</label>
+                            <input type="text" id="ad-soyad" name="ad_soyad" placeholder="Örn: Yusuf Döner" required>
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="eposta">E-Posta Adresiniz:</label>
+                            <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="arac-model">Araç Marka / Model / Yıl:</label>
+                            <input type="text" id="arac-model" name="arac_model" placeholder="Örn: 2016 VW Golf Mk7" required>
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="kurgu-tercihi">Süspansiyon Paketi veya Jant Seçiminiz:</label>
+                            <select id="kurgu-tercihi" name="kurgu_tercihi" required>
+                                <option value="">-- Bir paket veya jant modeli seçiniz --</option>
+                                <option value="coilover">Paket 01: Static Coilover &amp; Dip Basık (18.500 ₺ - 28.000 ₺)</option>
+                                <option value="air">Paket 02: Air Süspansiyon Kurulumu (45.000 ₺ - 65.000 ₺)</option>
+                                <option value="kamber">Paket 03: Kamber &amp; Çamurluk Uyumu (7.500 ₺ - 12.000 ₺)</option>
+                                <option value="style443">Jant: BMW Style 443 Takım (38.500 ₺)</option>
+                                <option value="bbs">Jant: BBS FI-R Takım (54.000 ₺)</option>
+                                <option value="boavista">Jant: VW Boavista Takım (24.500 ₺)</option>
+                                <option value="detroit">Jant: VW Detroit Takım (27.000 ₺)</option>
+                                <option value="arceo">Jant: Arceo Takım (32.000 ₺)</option>
+                                <option value="sparco">Jant: Sparco Assetto Gara Takım (36.500 ₺)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="proje-notu">Proje Detayları ve Beklentiniz:</label>
+                            <textarea id="proje-notu" name="proje_notu" rows="5" placeholder="Mevcut jant ölçünüzü (J / ET), hedeflediğiniz basıklık seviyesini ve sorularınızı yazabilirsiniz..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="buton-birincil tam-genislik">Başvuruyu Gönder</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="alt-bilgi">
+        <div class="konteyner footer-duzeni">
+            <div>
+                <p><strong>Apex Garage &amp; Stance Lab</strong> &copy; 2026 Tüm Hakları Saklıdır.</p>
+                <p><a href="index.html">Ana Sayfaya Dön</a> &bull; Dip Basık Süspansiyon &amp; Jant Fitment Vitrini</p>
+            </div>
+            <ul class="footer-linkler">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
